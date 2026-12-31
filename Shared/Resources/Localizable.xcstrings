@@ -3,6 +3,12 @@
   "strings" : {
     "Pointer" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeiger"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -19,6 +25,12 @@
     },
     "Slide to move · Tap to click\nUse two fingers to scroll" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wischen zum Bewegen · Tippen zum Klicken\nMit zwei Fingern scrollen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -35,6 +47,12 @@
     },
     "Pane for Glasshouse" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pane for Glasshouse"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -51,6 +69,12 @@
     },
     "LG OLED TV · %@" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LG OLED TV · %@"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -67,6 +91,12 @@
     },
     "On" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -83,6 +113,12 @@
     },
     "Screen off" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bildschirm aus"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -99,6 +135,12 @@
     },
     "Standby" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standby"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -115,6 +157,12 @@
     },
     "Maintenance" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wartung"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -131,6 +179,12 @@
     },
     "Tile" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kachel"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -147,6 +201,12 @@
     },
     "tile.icon" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Symbol"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -163,6 +223,12 @@
     },
     "tile.text" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -179,6 +245,12 @@
     },
     "Unreachable" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht erreichbar"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -195,6 +267,12 @@
     },
     "Up" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oben"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -211,6 +289,12 @@
     },
     "Down" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unten"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -227,6 +311,12 @@
     },
     "Left" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Links"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -243,6 +333,12 @@
     },
     "Right" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechts"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -259,6 +355,12 @@
     },
     "Rewind" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zurückspulen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -275,6 +377,12 @@
     },
     "Play/Pause" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wiedergabe/Pause"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -291,6 +399,12 @@
     },
     "Stop" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stopp"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -307,6 +421,12 @@
     },
     "Fast forward" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorspulen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -323,6 +443,12 @@
     },
     "Volume down" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leiser"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -339,6 +465,12 @@
     },
     "Volume up" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lauter"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -355,6 +487,12 @@
     },
     "Remote" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fernbedienung"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -371,6 +509,12 @@
     },
     "Picture" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bild"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -387,6 +531,12 @@
     },
     "Audio" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Audio"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -403,6 +553,12 @@
     },
     "Game" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spiel"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -419,6 +575,12 @@
     },
     "HDMI" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HDMI"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -435,6 +597,12 @@
     },
     "Stats" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Statistik"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -451,6 +619,12 @@
     },
     "Power" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein/Aus"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -467,6 +641,12 @@
     },
     "Dashboard ↗" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dashboard ↗\uFE0E"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -483,6 +663,12 @@
     },
     "Auto" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatisch"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -499,6 +685,12 @@
     },
     "Dark" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dunkel"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -515,6 +707,12 @@
     },
     "Light" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hell"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -531,6 +729,12 @@
     },
     "Quit" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beenden"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -547,6 +751,12 @@
     },
     "Address" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adresse"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -563,6 +773,12 @@
     },
     "Port" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Port"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -579,6 +795,12 @@
     },
     "Token" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Token"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -595,6 +817,12 @@
     },
     "Name" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -611,6 +839,12 @@
     },
     "Optional" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Optional"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -627,6 +861,12 @@
     },
     "TV" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TV"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -643,6 +883,12 @@
     },
     "Connecting…" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbinden …"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -659,6 +905,12 @@
     },
     "Wrong or missing token" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Token falsch oder fehlt"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -675,6 +927,12 @@
     },
     "Can’t reach this address" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adresse nicht erreichbar"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -691,6 +949,12 @@
     },
     "No Glasshouse server answered at this address" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unter dieser Adresse hat kein Glasshouse-Server geantwortet"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -707,6 +971,12 @@
     },
     "Dashboard tabs" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dashboard-Tabs"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -723,6 +993,12 @@
     },
     "Source" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quelle"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -739,6 +1015,12 @@
     },
     "D-pad" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Steuerkreuz"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -755,6 +1037,12 @@
     },
     "Playback" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wiedergabe"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -771,6 +1059,12 @@
     },
     "Volume" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lautstärke"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -787,6 +1081,12 @@
     },
     "Back" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zurück"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -803,6 +1103,12 @@
     },
     "Home" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Home"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -819,6 +1125,12 @@
     },
     "Settings" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -835,6 +1147,12 @@
     },
     "Mute" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stumm"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -851,6 +1169,12 @@
     },
     "OK" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -867,6 +1191,12 @@
     },
     "All settings ↗" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Einstellungen ↗\uFE0E"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -883,6 +1213,12 @@
     },
     "Game Optimizer isn't available on this TV" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Game Optimizer ist auf diesem TV nicht verfügbar"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -899,6 +1235,12 @@
     },
     "apps" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apps"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -915,6 +1257,12 @@
     },
     "TV channels" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TV-Sender"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -931,6 +1279,12 @@
     },
     "this input" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "dieser Eingang"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -947,6 +1301,12 @@
     },
     "Ports" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anschlüsse"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -963,6 +1323,12 @@
     },
     "Audio receiver" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Audio-Receiver"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -979,6 +1345,12 @@
     },
     "no device" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "kein Gerät"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -995,6 +1367,12 @@
     },
     "Audio formats ↗" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Audioformate ↗\uFE0E"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1011,6 +1389,12 @@
     },
     "Charts ↗" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diagramme ↗\uFE0E"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1027,6 +1411,12 @@
     },
     "Mode" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modus"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1043,6 +1433,12 @@
     },
     "Keys" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tasten"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1059,6 +1455,12 @@
     },
     "Unpin" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lösen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1075,6 +1477,12 @@
     },
     "Edit Action…" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktion bearbeiten …"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1091,6 +1499,12 @@
     },
     "%@ alone isn't enough: add ⌘, ⌃ or ⌥" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ allein reicht nicht: Füge ⌘, ⌃ oder ⌥ hinzu"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1107,6 +1521,12 @@
     },
     "Another app already uses %@" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine andere App verwendet %@ bereits"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1123,6 +1543,12 @@
     },
     "%@ is %@'s key" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ ist die Taste für %2$@"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1139,6 +1565,12 @@
     },
     "%@ is %@'s global shortcut" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ ist der globale Kurzbefehl für %2$@"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1155,6 +1587,12 @@
     },
     "Swap" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tauschen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1171,6 +1609,12 @@
     },
     "Cancel" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbrechen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1187,6 +1631,12 @@
     },
     "Pinned" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Angeheftet"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1203,6 +1653,12 @@
     },
     "Pinned to Remote" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An Fernbedienung angeheftet"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1219,6 +1675,12 @@
     },
     "Already pinned" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bereits angeheftet"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1235,6 +1697,12 @@
     },
     "PIN" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PIN"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1251,6 +1719,12 @@
     },
     "About this setting" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Über diese Einstellung"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1267,6 +1741,12 @@
     },
     "Pin to Remote" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An Fernbedienung anheften"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1283,6 +1763,12 @@
     },
     "New action" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neue Aktion"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1299,6 +1785,12 @@
     },
     "Edit action" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktion bearbeiten"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1315,6 +1807,12 @@
     },
     "Title" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titel"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1331,6 +1829,12 @@
     },
     "Steps" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schritte"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1347,6 +1851,12 @@
     },
     "+ Step" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+ Schritt"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1363,6 +1873,12 @@
     },
     "Delete" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Löschen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1379,6 +1895,12 @@
     },
     "Save" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sichern"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1395,6 +1917,12 @@
     },
     "Remote button" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fernbedienungstaste"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1411,6 +1939,12 @@
     },
     "Input" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eingang"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1427,6 +1961,12 @@
     },
     "App" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1443,6 +1983,12 @@
     },
     "Picture mode" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bildmodus"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1459,6 +2005,12 @@
     },
     "Setting" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellung"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1475,6 +2027,12 @@
     },
     "Screen on" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bildschirm ein"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1491,6 +2049,12 @@
     },
     "Sleep timer" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sleeptimer"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1507,6 +2071,12 @@
     },
     "Choose…" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auswählen …"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1523,6 +2093,12 @@
     },
     "Remove step" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schritt entfernen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1539,6 +2115,12 @@
     },
     "Off" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1555,6 +2137,12 @@
     },
     "%@ min" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Min."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1571,6 +2159,12 @@
     },
     "Value" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wert"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1587,6 +2181,12 @@
     },
     "Pane for Glasshouse, update available" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pane for Glasshouse, Update verfügbar"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1603,6 +2203,12 @@
     },
     "Pane for Glasshouse Settings" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen für Pane for Glasshouse"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1619,6 +2225,12 @@
     },
     "Settings…" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen …"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1635,6 +2247,12 @@
     },
     "Arrows" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pfeiltasten"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1651,6 +2269,12 @@
     },
     "Gaming" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gaming"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1667,6 +2291,12 @@
     },
     "Key" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taste"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1683,6 +2313,12 @@
     },
     "Alternative" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alternative"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1699,6 +2335,12 @@
     },
     "Actions" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktionen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1715,6 +2357,12 @@
     },
     "Edit" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bearbeiten"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1731,6 +2379,12 @@
     },
     "Pin" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anheften"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1747,6 +2401,12 @@
     },
     "Reset keys" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tasten zurücksetzen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1763,6 +2423,12 @@
     },
     "Used by %@" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwendet von %@"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1779,6 +2445,12 @@
     },
     "Shortcut used by %@" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kurzbefehl verwendet von %@"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1795,6 +2467,12 @@
     },
     "Nothing pinned yet. Use PIN on a setting, or + under Pinned on Remote." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch nichts angeheftet. Nutze PIN bei einer Einstellung oder + unter „Angeheftet“ auf der Fernbedienung."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1811,6 +2489,12 @@
     },
     "Connect a TV first" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zuerst einen TV verbinden"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1827,6 +2511,12 @@
     },
     "Click, then press a key · ⎋ cancels · ⌫ clears" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicken, dann Taste drücken · ⎋ bricht ab · ⌫ löscht"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1843,6 +2533,12 @@
     },
     "Move up" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach oben"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1859,6 +2555,12 @@
     },
     "Move down" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach unten"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1875,6 +2577,12 @@
     },
     "Done" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fertig"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1891,6 +2599,12 @@
     },
     "Close" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schließen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1907,6 +2621,12 @@
     },
     "Click a button to set its keys" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicke auf eine Schaltfläche, um ihre Tasten festzulegen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1923,6 +2643,12 @@
     },
     "Popover key" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Popover-Taste"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1939,6 +2665,12 @@
     },
     "Global shortcut" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Globaler Kurzbefehl"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1955,6 +2687,12 @@
     },
     "key.none" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "keine"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1971,6 +2709,12 @@
     },
     "shortcut.none" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "keiner"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1987,6 +2731,12 @@
     },
     "Change" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ändern"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2003,6 +2753,12 @@
     },
     "Set" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Festlegen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2019,6 +2775,12 @@
     },
     "Press a key" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taste drücken"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2035,6 +2797,12 @@
     },
     "Press ⌘, ⌃ or ⌥ + a key" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drücke ⌘, ⌃ oder ⌥ + eine Taste"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2051,6 +2819,12 @@
     },
     "Custom" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eigenes"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2067,6 +2841,12 @@
     },
     "Based on %@" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basiert auf %@"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2083,6 +2863,12 @@
     },
     "Replace" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ersetzen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2099,6 +2885,12 @@
     },
     "Replace your Custom profile?" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eigenes Profil ersetzen?"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2115,6 +2907,12 @@
     },
     "Add a TV…" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TV hinzufügen …"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2131,6 +2929,12 @@
     },
     "General" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allgemein"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2147,6 +2951,12 @@
     },
     "On this network" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In diesem Netzwerk"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2163,6 +2973,12 @@
     },
     "Search again" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erneut suchen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2179,6 +2995,12 @@
     },
     "Add" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hinzufügen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2195,6 +3017,12 @@
     },
     "Update" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktualisieren"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2211,6 +3039,12 @@
     },
     "Added" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hinzugefügt"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2227,6 +3061,12 @@
     },
     "Glasshouse TV" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glasshouse TV"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2243,6 +3083,12 @@
     },
     "Token needed" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Token erforderlich"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2259,6 +3105,12 @@
     },
     "Searching…" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suchen …"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2275,6 +3127,12 @@
     },
     "No TV found. Type its address below." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein TV gefunden. Gib unten seine Adresse ein."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2291,6 +3149,12 @@
     },
     "Address or dashboard link" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adresse oder Dashboard-Link"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2307,6 +3171,12 @@
     },
     "This TV needs its token" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieser TV benötigt sein Token"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2323,6 +3193,12 @@
     },
     "Not an address" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine gültige Adresse"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2339,6 +3215,12 @@
     },
     "Welcome" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Willkommen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2355,6 +3237,12 @@
     },
     "Pane needs Glasshouse on a rooted LG TV." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pane benötigt Glasshouse auf einem gerooteten LG TV."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2371,6 +3259,12 @@
     },
     "Glasshouse is a server for rooted LG webOS TVs. Install it first, then find your TV here." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glasshouse ist ein Server für gerootete LG-webOS-TVs. Installiere ihn zuerst und suche dann hier deinen TV."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2387,6 +3281,12 @@
     },
     "Install guide ↗" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installationsanleitung ↗\uFE0E"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2403,6 +3303,12 @@
     },
     "Glasshouse %@ is out of date" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glasshouse %@ ist veraltet"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2419,6 +3325,12 @@
     },
     "Update ↗" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktualisieren ↗\uFE0E"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2435,6 +3347,12 @@
     },
     "Connecting" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbinden"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2451,6 +3369,12 @@
     },
     "192.168.1.20 or http://…/?k=…" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "192.168.1.20 oder http://…/?k=…"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2467,6 +3391,12 @@
     },
     "TVs" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TVs"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2483,6 +3413,12 @@
     },
     "Use" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwenden"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2499,6 +3435,12 @@
     },
     "Remove" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entfernen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2515,6 +3457,12 @@
     },
     "Remove…" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entfernen …"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2531,6 +3479,12 @@
     },
     "Add a TV" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TV hinzufügen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2547,6 +3501,12 @@
     },
     "No TV" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein TV"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2563,6 +3523,12 @@
     },
     "No TV yet." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch kein TV."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2579,6 +3545,12 @@
     },
     "Remove %@?" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ entfernen?"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2595,6 +3567,12 @@
     },
     "Its pinned buttons and custom actions go with it." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die angehefteten Tasten und eigenen Aktionen werden mit entfernt."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2611,6 +3589,12 @@
     },
     "Theme" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erscheinungsbild"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2627,6 +3611,12 @@
     },
     "Open at login" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bei Anmeldung öffnen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2643,6 +3633,12 @@
     },
     "Language" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprache"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2659,6 +3655,12 @@
     },
     "System" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2675,6 +3677,12 @@
     },
     "English" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "English"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2691,6 +3699,12 @@
     },
     "Français" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Français"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2707,6 +3721,12 @@
     },
     "Applies when Pane restarts." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird nach einem Neustart von Pane übernommen."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2723,6 +3743,12 @@
     },
     "Restart Now" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jetzt neu starten"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2739,6 +3765,12 @@
     },
     "Allow Pane in System Settings › General › Login Items." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erlaube Pane unter „Systemeinstellungen“ › „Allgemein“ › „Anmeldeobjekte“."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2755,6 +3787,12 @@
     },
     "Open Local Network Settings" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen für „Lokales Netzwerk“ öffnen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2771,6 +3809,12 @@
     },
     "Blocked" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blockiert"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2787,6 +3831,12 @@
     },
     "Local network blocked" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lokales Netzwerk blockiert"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2803,6 +3853,12 @@
     },
     "Pane can’t reach your TV" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pane kann deinen TV nicht erreichen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2819,6 +3875,12 @@
     },
     "macOS denies Pane local network access. Allow it in System Settings › Privacy & Security › Local Network; it picks up again on its own." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS verweigert Pane den Zugriff auf das lokale Netzwerk. Erlaube ihn unter „Systemeinstellungen“ › „Datenschutz & Sicherheit“ › „Lokales Netzwerk“; die Verbindung wird dann von selbst wiederhergestellt."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2835,6 +3897,12 @@
     },
     "iOS denies Pane local network access. Allow it in Settings › Privacy & Security › Local Network; it picks up again on its own." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iOS verweigert Pane den Zugriff auf das lokale Netzwerk. Erlaube ihn unter „Einstellungen“ › „Datenschutz & Sicherheit“ › „Lokales Netzwerk“; die Verbindung wird dann von selbst wiederhergestellt."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2851,6 +3919,12 @@
     },
     "%@ already uses this address" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ verwendet diese Adresse bereits"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2867,6 +3941,12 @@
     },
     "TV: %@" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TV: %@"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2883,6 +3963,12 @@
     },
     "Pane %@ is available" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pane %@ ist verfügbar"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2899,6 +3985,12 @@
     },
     "Install" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installieren"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2915,6 +4007,12 @@
     },
     "Later" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Später"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2931,6 +4029,12 @@
     },
     "Update available" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Update verfügbar"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2947,6 +4051,12 @@
     },
     "Pane for Glasshouse %@ is ready to install." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pane for Glasshouse %@ kann installiert werden."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2963,6 +4073,12 @@
     },
     "Check for Updates…" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach Updates suchen …"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2979,6 +4095,12 @@
     },
     "Updates" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Updates"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2995,6 +4117,12 @@
     },
     "Check automatically" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatisch suchen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3011,6 +4139,12 @@
     },
     "Check Now" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jetzt suchen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3027,6 +4161,12 @@
     },
     "Version %@ (%@)" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version %@ (%@)"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3043,6 +4183,12 @@
     },
     "About" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Über"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3059,6 +4205,12 @@
     },
     "A remote for your Glasshouse TV, in the menu bar." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine Fernbedienung für deinen Glasshouse TV in der Menüleiste."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3075,6 +4227,12 @@
     },
     "Website ↗" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Website ↗\uFE0E"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3091,6 +4249,12 @@
     },
     "Source ↗" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quellcode ↗\uFE0E"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3107,6 +4271,12 @@
     },
     "License ↗" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lizenz ↗\uFE0E"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3123,6 +4293,12 @@
     },
     "Thanks" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dank"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3139,6 +4315,12 @@
     },
     "Pane talks to Glasshouse and borrows the look of its dashboard." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pane kommuniziert mit Glasshouse und übernimmt das Aussehen seines Dashboards."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3155,6 +4337,12 @@
     },
     "by Rory Gallagher" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "von Rory Gallagher"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3171,6 +4359,12 @@
     },
     "by Mikhail Sharanda" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "von Mikhail Sharanda"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3187,6 +4381,12 @@
     },
     "by Rodrigo Fuenzalida" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "von Rodrigo Fuenzalida"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3203,6 +4403,12 @@
     },
     "by the Sparkle Project" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "vom Sparkle-Projekt"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3219,6 +4425,12 @@
     },
     "Panel maintenance" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel-Wartung"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3235,6 +4447,12 @@
     },
     "Turn on the TV even during panel maintenance" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TV auch während der Panel-Wartung einschalten"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3251,6 +4469,12 @@
     },
     "Triggering an action then interrupts the maintenance." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Auslösen einer Aktion unterbricht dann die Wartung."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3267,6 +4491,12 @@
     },
     "Global shortcuts" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Globale Kurzbefehle"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3283,6 +4513,12 @@
     },
     "They work in any app, even with the popover closed. Use ⌘, ⌃ or ⌥." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sie funktionieren in jeder App, auch bei geschlossenem Popover. Verwende ⌘, ⌃ oder ⌥."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3299,6 +4535,12 @@
     },
     "Not active: another app uses it" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht aktiv: Eine andere App verwendet ihn"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3315,6 +4557,12 @@
     },
     "Already used by %@" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bereits verwendet von %@"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3331,6 +4579,12 @@
     },
     "+ Add a global shortcut…" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+ Globalen Kurzbefehl hinzufügen …"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3347,6 +4601,12 @@
     },
     "Buttons" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tasten"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3363,6 +4623,12 @@
     },
     "Another app already uses this shortcut" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine andere App verwendet diesen Kurzbefehl bereits"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3379,6 +4645,12 @@
     },
     "Add ⌘, ⌃ or ⌥" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Füge ⌘, ⌃ oder ⌥ hinzu"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3395,6 +4667,12 @@
     },
     "Profile · popover open" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil · Popover geöffnet"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3411,6 +4689,12 @@
     },
     "Turning on the TV…" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TV wird eingeschaltet …"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3427,6 +4711,12 @@
     },
     "Pin again" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erneut anheften"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3443,6 +4733,12 @@
     },
     "New Action…" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neue Aktion …"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3459,6 +4755,12 @@
     },
     "Drag a pin to move it, click it to edit it." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Angeheftetes Element ziehen, um es zu bewegen, klicken, um es zu bearbeiten."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3475,6 +4777,12 @@
     },
     "Try without a TV" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohne TV ausprobieren"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3491,6 +4799,12 @@
     },
     "Demo" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demo"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3507,6 +4821,12 @@
     },
     "A fake TV, offline" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein simulierter TV, offline"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3523,6 +4843,12 @@
     },
     "Exit" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verlassen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3539,6 +4865,12 @@
     },
     "PS7 + Game" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PS7 + Spiel"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3555,6 +4887,12 @@
     },
     "Open Settings" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen öffnen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3571,6 +4909,12 @@
     },
     "Remote column" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spalte mit Fernbedienung"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3587,6 +4931,12 @@
     },
     "remoteSide.left" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Links"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3603,6 +4953,12 @@
     },
     "remoteSide.right" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechts"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3619,6 +4975,12 @@
     },
     "When the iPad is wide enough for two columns." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wenn das iPad breit genug für zwei Spalten ist."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3635,6 +4997,12 @@
     },
     "Keyboard" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tastatur"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3651,6 +5019,12 @@
     },
     "With a keyboard attached, its keys work the remote while Pane is in front." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ist eine Tastatur angeschlossen, steuern ihre Tasten die Fernbedienung, solange Pane im Vordergrund ist."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3667,6 +5041,12 @@
     },
     "Tap a box, then press a key. Tap it again to cancel; ⌫ clears it." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tippe auf ein Feld und drücke dann eine Taste. Erneut tippen bricht ab; ⌫ löscht die Belegung."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3683,6 +5063,12 @@
     },
     "A remote for your Glasshouse TV." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine Fernbedienung für deinen Glasshouse TV."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3699,6 +5085,12 @@
     },
     "Pane needs a TV with Glasshouse." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pane benötigt einen TV mit Glasshouse."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3715,6 +5107,12 @@
     },
     "Glasshouse is a server for LG webOS TVs. Install it on your TV first, then find your TV here." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glasshouse ist ein Server für LG-webOS-TVs. Installiere ihn zuerst auf deinem TV und suche dann hier deinen TV."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3731,6 +5129,12 @@
     },
     "tab.remote" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fernbedienung"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3747,6 +5151,12 @@
     },
     "tab.audio" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Audio"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3763,6 +5173,12 @@
     },
     "More" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mehr"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3779,6 +5195,12 @@
     },
     "State unknown" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status unbekannt"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3795,6 +5217,12 @@
     },
     "TV not found: it may be off, or have a new address." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TV nicht gefunden: Er ist möglicherweise aus oder hat eine neue Adresse."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3811,6 +5239,12 @@
     },
     "Find it" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suchen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3827,6 +5261,12 @@
     },
     "Find it on this network" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In diesem Netzwerk suchen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3843,6 +5283,12 @@
     },
     "Find %@" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ suchen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3859,6 +5305,12 @@
     },
     "Saved at %@:%@. Touch the server that is this TV to give it its new address." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gesichert unter %@:%@. Tippe auf den Server, der zu diesem TV gehört, um ihm die neue Adresse zuzuweisen."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3875,6 +5327,12 @@
     },
     "No other Glasshouse server found. Check that the TV is on and search again, or type its new address in Settings › TVs." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein anderer Glasshouse-Server gefunden. Prüfe, ob der TV eingeschaltet ist, und suche erneut, oder gib seine neue Adresse unter „Einstellungen“ › „TVs“ ein."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3891,6 +5349,12 @@
     },
     "Try the demo" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demo ausprobieren"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3907,6 +5371,12 @@
     },
     "Exit the demo" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demo verlassen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3923,6 +5393,12 @@
     },
     "A fake TV, offline, to try Pane without touching yours." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein simulierter TV, offline, um Pane auszuprobieren, ohne deinen anzurühren."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3939,6 +5415,12 @@
     },
     "Pin to the remote" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An die Fernbedienung anheften"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3955,6 +5437,12 @@
     },
     "Pinned to the remote" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An die Fernbedienung angeheftet"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3971,6 +5459,12 @@
     },
     "Drag a pin to move it, tap it to edit it." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Angeheftetes Element ziehen, um es zu bewegen, tippen, um es zu bearbeiten."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3987,6 +5481,12 @@
     },
     "Click and drag to move\nClick to select\nRight-click to go back\nScroll with the wheel or two fingers" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicken und ziehen zum Bewegen\nKlicken zum Auswählen\nRechtsklick für Zurück\nScrollen mit dem Rad oder zwei Fingern"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4003,6 +5503,12 @@
     },
     "Drag" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ziehen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4019,6 +5525,12 @@
     },
     "⌥ held" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌥ gedrückt"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4035,6 +5547,12 @@
     },
     "Option held" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wahltaste gedrückt"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4051,6 +5569,12 @@
     },
     "Option" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wahltaste"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4067,6 +5591,12 @@
     },
     "About the gestures" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Über die Gesten"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4083,6 +5613,12 @@
     },
     "**Moving the TV pointer**" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**TV-Zeiger bewegen**"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4099,6 +5635,12 @@
     },
     "**⌥ held**: hold ⌥ and move the mouse or a finger on the trackpad, without clicking. Click whenever you like: the click goes to the TV. The Mac cursor stays on the pad." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**⌥ gedrückt**: Halte ⌥ gedrückt und bewege die Maus oder einen Finger auf dem Trackpad, ohne zu klicken. Klicke, wann du willst: Der Klick geht an den TV. Der Mac-Zeiger bleibt auf dem Feld."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4115,6 +5657,12 @@
     },
     "**Drag**: hold the click and move. Release, then click to select." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Ziehen**: Halte die Maustaste gedrückt und bewege. Loslassen, dann zum Auswählen klicken."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4131,6 +5679,12 @@
     },
     "In both: right-click goes back, the wheel or two fingers scroll, and what you type goes to the TV." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bei beiden: Rechtsklick geht zurück, das Rad oder zwei Finger scrollen, und deine Eingaben gehen an den TV."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4147,6 +5701,12 @@
     },
     "Hold %@ and move to point" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ gedrückt halten und bewegen, um zu zeigen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4163,6 +5723,12 @@
     },
     "Click to select\nRight-click to go back\nScroll with the wheel or two fingers" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicken zum Auswählen\nRechtsklick für Zurück\nScrollen mit dem Rad oder zwei Fingern"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4179,6 +5745,12 @@
     },
     "Moving the pointer" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeiger bewegen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4195,6 +5767,12 @@
     },
     "Type to write on the TV" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tippen, um auf dem TV zu schreiben"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4211,6 +5789,12 @@
     },
     "No text field selected on the TV" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Textfeld auf dem TV ausgewählt"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4227,6 +5811,12 @@
     },
     "Lowercase only in this app" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In dieser App nur Kleinbuchstaben"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4243,6 +5833,12 @@
     },
     "Text not sent" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text nicht gesendet"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4259,6 +5855,12 @@
     },
     "Sent" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gesendet"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4275,6 +5877,12 @@
     },
     "Tap the keyboard to type on the TV" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tippe auf die Tastatur, um auf dem TV zu schreiben"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4291,6 +5899,12 @@
     },
     "Type on the TV" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf dem TV schreiben"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4307,6 +5921,12 @@
     },
     "Apps" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apps"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4323,6 +5943,12 @@
     },
     "Pin…" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anheften …"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4339,6 +5965,24 @@
     },
     "%lld apps" : {
       "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld App"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Apps"
+                }
+              }
+            }
+          }
+        },
         "en" : {
           "variations" : {
             "plural" : {
@@ -4379,6 +6023,12 @@
     },
     "%lld pinned" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld angeheftet"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4407,6 +6057,12 @@
     },
     "Apps appear once the TV answers" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apps erscheinen, sobald der TV antwortet"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4423,6 +6079,12 @@
     },
     "app.pinned" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Angeheftet"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4439,6 +6101,12 @@
     },
     "In memory" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Speicher"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4455,6 +6123,12 @@
     },
     "Close this app?" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese App schließen?"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4471,6 +6145,12 @@
     },
     "Close app" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App schließen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4487,6 +6167,12 @@
     },
     "Closing…" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird geschlossen …"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4503,6 +6189,12 @@
     },
     "Closing %@ will interrupt what is playing on the TV." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wenn du %@ schließt, wird die Wiedergabe auf dem TV unterbrochen."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4519,6 +6211,12 @@
     },
     "On screen" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf dem Bildschirm"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4535,6 +6233,12 @@
     },
     "%@ MB" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ MB"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4551,6 +6255,12 @@
     },
     "Close all apps?" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Apps schließen?"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4567,6 +6277,12 @@
     },
     "Close all" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle schließen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4583,6 +6299,12 @@
     },
     "This will close all apps and clear recent apps. Playback on the TV will be interrupted." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dadurch werden alle Apps geschlossen und die zuletzt verwendeten Apps gelöscht. Die Wiedergabe auf dem TV wird unterbrochen."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4599,6 +6321,12 @@
     },
     "Pointer mode" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeigermodus"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4615,6 +6343,12 @@
     },
     "Touchpad" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Touchpad"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4631,6 +6365,12 @@
     },
     "Motion" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bewegung"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4647,6 +6387,12 @@
     },
     "Sensitivity" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Empfindlichkeit"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4663,6 +6409,12 @@
     },
     "Pointer active" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeiger aktiv"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4679,6 +6431,12 @@
     },
     "Hold and point · Tap to click" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Halten und zeigen · Tippen zum Klicken"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4695,6 +6453,12 @@
     },
     "Use two fingers to scroll" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit zwei Fingern scrollen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4711,6 +6475,12 @@
     },
     "Pointer settings" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeigereinstellungen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4727,6 +6497,12 @@
     },
     "Vibration" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vibration"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4743,6 +6519,12 @@
     },
     "Reset to 1×" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf 1× zurücksetzen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4759,6 +6541,12 @@
     },
     "Recent" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zuletzt verwendet"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4775,6 +6563,12 @@
     },
     "Open" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffnen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
